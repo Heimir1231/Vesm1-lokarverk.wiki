@@ -15,7 +15,7 @@
   passa samann
 * Ein perann virkar ekki. Gat ekki lagað það vegna þess að ég var búinn að líma hana við tréð með Super Glue
 
-**Myndir af 2D skjalinu og eftir lóðun**
+**Myndir af 2D skjalinu og Videó af verkefninu**
 
 [Videó af jólatrénu tilbúið](https://youtu.be/4IXfpYJqkes)
 
